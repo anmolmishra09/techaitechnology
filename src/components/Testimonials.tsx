@@ -119,7 +119,7 @@ const TestimonialCard = ({ testimonial }: { testimonial: typeof testimonials[0] 
           if (fallback) fallback.style.display = 'flex';
         }}
       />
-      <div className="hidden w-12 h-12 rounded-full bg-gradient-to-br from-orange-500 to-amber-500 items-center justify-center text-white font-bold">
+      <div className="hidden w-12 h-12 rounded-full bg-gradient-to-br from-blue-1000 to-blue-600 items-center justify-center text-white font-bold">
         {testimonial.avatar}
       </div>
       <div>
@@ -196,7 +196,7 @@ export function Testimonials({ onNavigate }: TestimonialsProps) {
           </p>
           <button 
             onClick={handleStartBuilding}
-            className="px-8 py-4 bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white rounded-lg font-semibold shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300"
+            className="px-8 py-4 bg-gradient-to-r from-orange-600 to-blue-700 hover:from-orange-700 hover:to-amber-700 text-white rounded-lg font-semibold shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300"
           >
             Start Building Today
           </button>

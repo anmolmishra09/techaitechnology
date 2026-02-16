@@ -23,7 +23,7 @@ export function CTABanner({ onNavigate }: CTABannerProps) {
   };
 
   return (
-    <section className="relative z-10 px-4 pb-24 pt-12 bg-gradient-to-b from-orange-50 to-white dark:from-indigo-950 dark:to-slate-950">
+    <section className="relative z-10 px-4 pb-24 pt-12 bg-gradient-to-b from-blue-100 to-white dark:from-indigo-950 dark:to-slate-950">
       <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

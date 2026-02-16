@@ -17,7 +17,7 @@ export function VisionMissionPage({ onBack }: VisionMissionPageProps) {
         <div className="space-y-16">
           {/* Header */}
           <div className="text-center space-y-4">
-            <h1 className="text-5xl font-bold bg-gradient-to-r from-orange-600 to-amber-600 dark:from-orange-400 dark:to-amber-400 bg-clip-text text-transparent">
+            <h1 className="text-5xl font-bold bg-gradient-to-r from-orange-600 to-blue-700 dark:from-orange-400 dark:to-amber-400 bg-clip-text text-transparent">
               Vision & Mission
             </h1>
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
@@ -26,9 +26,9 @@ export function VisionMissionPage({ onBack }: VisionMissionPageProps) {
           </div>
 
           {/* Vision Section */}
-          <div className="bg-gradient-to-br from-orange-50 to-amber-50 dark:from-orange-900/10 dark:to-amber-900/10 rounded-2xl p-8 md:p-12 border border-orange-100 dark:border-orange-800">
+          <div className="bg-gradient-to-br from-blue-100 to-blue-200 dark:from-orange-900/10 dark:to-amber-900/10 rounded-2xl p-8 md:p-12 border border-orange-100 dark:border-orange-800">
             <div className="flex items-center gap-4 mb-6">
-              <div className="p-4 bg-gradient-to-br from-orange-500 to-amber-500 rounded-xl shadow-lg">
+              <div className="p-4 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl shadow-lg">
                 <Eye className="w-8 h-8 text-white" />
               </div>
               <h2 className="text-3xl font-bold text-gray-900 dark:text-white">Our Vision</h2>

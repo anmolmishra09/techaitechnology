@@ -10,13 +10,13 @@ const templates = [
     icon: FileText,
     title: "Landing Page",
     description: "High-converting landing pages with modern design, animations, and SEO optimization",
-    color: "from-orange-500 to-amber-500"
+    color: "from-blue-1000 to-blue-600"
   },
   {
     icon: Globe,
     title: "Web App",
     description: "Full-featured web applications with authentication, database, and real-time features",
-    color: "from-amber-500 to-yellow-500"
+    color: "from-blue-2000 to-blue-2000"
   },
   {
     icon: Building,
@@ -34,13 +34,13 @@ const templates = [
     icon: Smartphone,
     title: "Mobile App",
     description: "Cross-platform mobile apps with native features and smooth performance",
-    color: "from-yellow-500 to-amber-500"
+    color: "from-blue-2000 to-blue-2000"
   },
   {
     icon: LayoutDashboard,
     title: "Dashboard",
     description: "Analytics dashboards with real-time data visualization and reporting",
-    color: "from-orange-500 to-amber-600"
+    color: "from-blue-500 to-blue-700"
   }
 ];
 

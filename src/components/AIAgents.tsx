@@ -34,7 +34,7 @@ const agents = [
 
 export function AIAgents() {
   return (
-    <section className="bg-gradient-to-b from-amber-50 to-orange-50 dark:from-indigo-950 dark:to-slate-950 py-24 px-4 relative overflow-hidden">
+    <section className="bg-gradient-to-b from-blue-200 to-orange-50 dark:from-indigo-950 dark:to-slate-950 py-24 px-4 relative overflow-hidden">
       {/* Subtle background decoration */}
       <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-orange-100/50 dark:from-orange-900/20 via-transparent to-transparent pointer-events-none" />
       

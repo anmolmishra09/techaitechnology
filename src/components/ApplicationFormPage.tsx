@@ -32,7 +32,7 @@ export function ApplicationFormPage({ jobTitle, onBack }: { jobTitle: string; on
 
   if (isSubmitted) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-50 dark:from-slate-950 dark:via-slate-900 dark:to-orange-950/30 px-4 py-12 flex items-center justify-center">
+      <div className="min-h-screen bg-gradient-to-br from-blue-100 via-blue-200 to-blue-200 dark:from-slate-950 dark:via-slate-900 dark:to-orange-950/30 px-4 py-12 flex items-center justify-center">
         <div className="max-w-md w-full text-center">
           <div className="mx-auto w-20 h-20 bg-gradient-to-br from-green-100 to-emerald-100 dark:from-green-900/30 dark:to-emerald-900/30 rounded-full flex items-center justify-center mb-6 shadow-lg">
             <CheckCircle2 className="w-10 h-10 text-green-600 dark:text-green-400" />
@@ -41,7 +41,7 @@ export function ApplicationFormPage({ jobTitle, onBack }: { jobTitle: string; on
           <p className="text-slate-600 dark:text-slate-400 mb-8">
             Thank you for applying for the <span className="font-semibold text-orange-600 dark:text-orange-400">{jobTitle}</span> position. Our team will review your application and get back to you soon.
           </p>
-          <Button onClick={onBack} className="bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white px-8 py-6 rounded-xl shadow-lg hover:shadow-xl transition-all">
+          <Button onClick={onBack} className="bg-gradient-to-r from-orange-600 to-blue-700 hover:from-orange-700 hover:to-amber-700 text-white px-8 py-6 rounded-xl shadow-lg hover:shadow-xl transition-all">
             Back to Careers
           </Button>
         </div>
@@ -50,7 +50,7 @@ export function ApplicationFormPage({ jobTitle, onBack }: { jobTitle: string; on
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-50 dark:from-slate-950 dark:via-slate-900 dark:to-orange-950/30 px-4 py-12">
+    <div className="min-h-screen bg-gradient-to-br from-orange-50 via-amber-50 to-blue-200 dark:from-slate-950 dark:via-slate-900 dark:to-orange-950/30 px-4 py-12">
       <div className="max-w-2xl mx-auto">
         <Button 
           variant="ghost" 

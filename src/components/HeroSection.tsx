@@ -49,84 +49,84 @@ export function HeroSection() {
   };
 
   return (
-    <section className="relative min-h-screen flex flex-col items-center justify-center px-4 overflow-hidden bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-50 dark:from-slate-950 dark:via-indigo-950 dark:to-slate-950 transition-colors duration-300">
+    <section className="relative min-h-screen flex flex-col items-center justify-center px-2 sm:px-4 overflow-hidden bg-gradient-to-br from-white via-blue-50 to-blue-200 dark:from-blue-950 dark:via-blue-900 dark:to-blue-800 transition-colors duration-300">
       {/* Soft Background Layers */}
-      <div className="absolute inset-0 bg-gradient-to-br from-orange-50/80 via-amber-50/80 to-yellow-50/80 dark:from-slate-950/80 dark:via-indigo-950/80 dark:to-slate-950/80" />
+      <div className="absolute inset-0 bg-gradient-to-br from-white/80 via-blue-100/80 to-blue-200/80 dark:from-blue-950/80 dark:via-blue-900/80 dark:to-blue-800/80" />
       
       {/* Interactive LLM Animation */}
-      {/* <LLMInteractiveAnimation /> */}
+      <LLMInteractiveAnimation />
       
       {/* Organic Floating Shapes - Orange and Amber theme */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none z-0">
-        <div className="absolute top-[-10%] left-[-5%] w-[500px] h-[500px] bg-orange-200/60 dark:bg-orange-900/30 rounded-full blur-[120px] animate-pulse" />
-        <div className="absolute top-[10%] right-[-10%] w-[400px] h-[400px] bg-amber-200/50 dark:bg-amber-900/30 rounded-full blur-[100px] animate-pulse" style={{ animationDelay: "0.5s" }} />
-        <div className="absolute top-[40%] left-[30%] w-[300px] h-[300px] bg-yellow-200/40 dark:bg-yellow-900/30 rounded-full blur-[80px] animate-pulse" style={{ animationDelay: "1s" }} />
-        <div className="absolute bottom-[-5%] right-[10%] w-[450px] h-[450px] bg-orange-300/50 dark:bg-orange-900/30 rounded-full blur-[110px] animate-pulse" style={{ animationDelay: "1.5s" }} />
-        <div className="absolute bottom-[20%] left-[-10%] w-[350px] h-[350px] bg-amber-300/40 dark:bg-amber-900/30 rounded-full blur-[90px] animate-pulse" style={{ animationDelay: "2s" }} />
+        <div className="absolute top-[-10%] left-[-5%] w-[500px] h-[500px] bg-blue-200/60 dark:bg-blue-900/30 rounded-full blur-[120px] animate-pulse" />
+        <div className="absolute top-[10%] right-[-10%] w-[400px] h-[400px] bg-blue-100/50 dark:bg-blue-800/30 rounded-full blur-[100px] animate-pulse" style={{ animationDelay: "0.5s" }} />
+        <div className="absolute top-[40%] left-[30%] w-[300px] h-[300px] bg-blue-300/40 dark:bg-blue-700/30 rounded-full blur-[80px] animate-pulse" style={{ animationDelay: "1s" }} />
+        <div className="absolute bottom-[-5%] right-[10%] w-[450px] h-[450px] bg-blue-300/50 dark:bg-blue-900/30 rounded-full blur-[110px] animate-pulse" style={{ animationDelay: "1.5s" }} />
+        <div className="absolute bottom-[20%] left-[-10%] w-[350px] h-[350px] bg-blue-200/40 dark:bg-blue-800/30 rounded-full blur-[90px] animate-pulse" style={{ animationDelay: "2s" }} />
       </div>
 
       {/* Hero Content */}
-      <div className="relative z-10 text-center max-w-5xl mx-auto pointer-events-none">
-        <h1 className="font-bold text-slate-900 dark:text-white text-4xl md:text-6xl lg:text-7xl leading-tight mb-6 tracking-tight">
+      <div className="relative z-10 text-center max-w-2xl sm:max-w-3xl md:max-w-5xl mx-auto pointer-events-none px-2 sm:px-0">
+        <h1 className="font-bold bg-gradient-to-r from-blue-700 via-blue-500 to-blue-400 dark:from-blue-300 dark:via-blue-200 dark:to-blue-100 bg-clip-text text-transparent text-2xl xs:text-3xl sm:text-4xl md:text-6xl lg:text-7xl leading-tight mb-4 sm:mb-6 tracking-tight">
           Think It. Type It. Launch It.
         </h1>
         
         {/* Rotating Text Section */}
         <div className="mb-8">
-          <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold text-slate-900 dark:text-white mb-2">
+          <h2 className="text-xl xs:text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold text-blue-900 dark:text-white mb-2">
             Build production-ready
           </h2>
-          <div className="flex items-center justify-center gap-2 min-h-[60px] md:min-h-[80px]">
+          <div className="flex flex-wrap items-center justify-center gap-1 sm:gap-2 min-h-[40px] sm:min-h-[60px] md:min-h-[80px]">
             <span 
-              className={`text-3xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-orange-600 via-amber-600 to-yellow-600 dark:from-orange-400 dark:via-amber-400 dark:to-yellow-400 bg-clip-text text-transparent transition-opacity duration-300 ${isVisible ? 'opacity-100' : 'opacity-0'}`}
+              className={`text-3xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-blue-600 via-blue-500 to-blue-400 dark:from-blue-400 dark:via-blue-300 dark:to-blue-200 bg-clip-text text-transparent transition-opacity duration-300 ${isVisible ? 'opacity-100' : 'opacity-0'}`}
             >
               {rotatingTexts[currentTextIndex]}
             </span>
-            <span className="text-3xl md:text-5xl lg:text-6xl font-bold text-orange-600 dark:text-orange-400 animate-pulse">|</span>
+            <span className="text-3xl md:text-5xl lg:text-6xl font-bold text-blue-600 dark:text-blue-400 animate-pulse">|</span>
           </div>
         </div>
 
         {/* Input Section */}
-        <div className="mb-8 pointer-events-auto">
-          <p className="text-xl md:text-2xl text-slate-700 dark:text-slate-300 mb-6 font-medium">
+        <div className="mb-6 sm:mb-8 pointer-events-auto w-full">
+          <p className="text-base sm:text-xl md:text-2xl text-blue-700 dark:text-blue-200 mb-4 sm:mb-6 font-medium">
             What can I build for you today?
           </p>
-          <div className="max-w-3xl mx-auto bg-white dark:bg-slate-900 rounded-2xl shadow-2xl p-3 border-2 border-orange-200 dark:border-slate-700">
-            <div className="flex gap-2">
+          <div className="max-w-full sm:max-w-3xl mx-auto bg-white dark:bg-blue-900 rounded-2xl shadow-2xl p-2 sm:p-3 border-2 border-blue-200 dark:border-blue-700">
+            <div className="flex flex-col sm:flex-row gap-2">
               <input
                 type="text"
                 placeholder="Describe your project... (e.g., A social media dashboard with analytics)"
-                className="flex-1 px-6 py-4 rounded-xl bg-transparent text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none text-lg"
+                className="flex-1 px-4 py-3 sm:px-6 sm:py-4 rounded-xl bg-transparent text-blue-900 dark:text-white placeholder-blue-400 dark:placeholder-blue-300 focus:outline-none text-base sm:text-lg"
                 onKeyDown={handleInputKeyDown}
               />
-              <Button 
-                onClick={scrollToFeatures}
-                className="bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white rounded-xl px-8 py-4 text-lg font-medium shadow-xl shadow-orange-500/30 hover:shadow-2xl hover:shadow-orange-500/40 transition-all duration-300 cursor-pointer whitespace-nowrap"
-              >
-                Build Now
-              </Button>
+                <Button 
+                  onClick={scrollToFeatures}
+                  className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white rounded-xl px-6 py-3 sm:px-8 sm:py-4 text-base sm:text-lg font-medium shadow-xl shadow-blue-500/30 hover:shadow-2xl hover:shadow-blue-500/40 transition-all duration-300 cursor-pointer whitespace-nowrap"
+                >
+                  Build Now
+                </Button>
             </div>
           </div>
         </div>
 
         {/* Quick Actions */}
-        <div className="flex flex-wrap items-center justify-center gap-4 mb-8 pointer-events-auto">
-          <button onClick={scrollToFeatures} className="flex items-center gap-2 px-5 py-3 bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm rounded-xl border border-slate-200 dark:border-slate-700 hover:border-orange-400 dark:hover:border-orange-600 hover:shadow-lg transition-all duration-300 group">
-            <Upload className="w-5 h-5 text-orange-600 dark:text-orange-400 group-hover:scale-110 transition-transform" />
-            <span className="text-slate-700 dark:text-slate-300 font-medium">Import</span>
+        <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4 mb-6 sm:mb-8 pointer-events-auto">
+          <button onClick={scrollToFeatures} className="flex items-center gap-1 sm:gap-2 px-4 py-2 sm:px-5 sm:py-3 bg-white/80 dark:bg-blue-900/80 backdrop-blur-sm rounded-xl border border-blue-200 dark:border-blue-700 hover:border-blue-400 dark:hover:border-blue-600 hover:shadow-lg transition-all duration-300 group text-xs sm:text-base">
+            <Upload className="w-5 h-5 text-blue-600 dark:text-blue-400 group-hover:scale-110 transition-transform" />
+            <span className="text-blue-700 dark:text-blue-200 font-medium">Import</span>
           </button>
-          <button onClick={scrollToTemplates} className="flex items-center gap-2 px-5 py-3 bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm rounded-xl border border-slate-200 dark:border-slate-700 hover:border-orange-400 dark:hover:border-orange-600 hover:shadow-lg transition-all duration-300 group">
-            <Code2 className="w-5 h-5 text-orange-600 dark:text-orange-400 group-hover:scale-110 transition-transform" />
-            <span className="text-slate-700 dark:text-slate-300 font-medium">Frameworks</span>
+          <button onClick={scrollToTemplates} className="flex items-center gap-1 sm:gap-2 px-4 py-2 sm:px-5 sm:py-3 bg-white/80 dark:bg-blue-900/80 backdrop-blur-sm rounded-xl border border-blue-200 dark:border-blue-700 hover:border-blue-400 dark:hover:border-blue-600 hover:shadow-lg transition-all duration-300 group text-xs sm:text-base">
+            <Code2 className="w-5 h-5 text-blue-600 dark:text-blue-400 group-hover:scale-110 transition-transform" />
+            <span className="text-blue-700 dark:text-blue-200 font-medium">Frameworks</span>
           </button>
-          <button onClick={scrollToFeatures} className="flex items-center gap-2 px-5 py-3 bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm rounded-xl border border-slate-200 dark:border-slate-700 hover:border-orange-400 dark:hover:border-orange-600 hover:shadow-lg transition-all duration-300 group">
-            <Puzzle className="w-5 h-5 text-orange-600 dark:text-orange-400 group-hover:scale-110 transition-transform" />
-            <span className="text-slate-700 dark:text-slate-300 font-medium">Integrations</span>
+          <button onClick={scrollToFeatures} className="flex items-center gap-1 sm:gap-2 px-4 py-2 sm:px-5 sm:py-3 bg-white/80 dark:bg-blue-900/80 backdrop-blur-sm rounded-xl border border-blue-200 dark:border-blue-700 hover:border-blue-400 dark:hover:border-blue-600 hover:shadow-lg transition-all duration-300 group text-xs sm:text-base">
+            <Puzzle className="w-5 h-5 text-blue-600 dark:text-blue-400 group-hover:scale-110 transition-transform" />
+            <span className="text-blue-700 dark:text-blue-200 font-medium">Integrations</span>
           </button>
         </div>
 
         {/* Subtext */}
-        <p className="text-sm md:text-base text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+        <p className="text-xs sm:text-sm md:text-base text-blue-600 dark:text-blue-200 max-w-xs sm:max-w-2xl mx-auto">
           From concept to production-ready solutions in minutes. AI-powered development that understands your vision.
         </p>
       </div>

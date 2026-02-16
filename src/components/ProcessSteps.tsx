@@ -66,7 +66,7 @@ const OnePromptGraphic = () => (
     </div>
     
     {/* Central processing unit */}
-    <div className="relative w-48 h-48 bg-gradient-to-br from-orange-500 to-amber-500 rounded-3xl flex items-center justify-center animate-pulse-slow shadow-2xl">
+    <div className="relative w-48 h-48 bg-gradient-to-br from-blue-1000 to-blue-600 rounded-3xl flex items-center justify-center animate-pulse-slow shadow-2xl">
       <Sparkles className="w-24 h-24 text-white animate-spin-slow" />
     </div>
     
@@ -95,7 +95,7 @@ const BackendGraphic = () => (
       
       {/* Server */}
       <div className="flex items-center gap-4 animate-slide-right" style={{ animationDelay: '0.3s' }}>
-        <div className="w-16 h-16 bg-gradient-to-br from-orange-500 to-amber-500 rounded-2xl flex items-center justify-center animate-pulse-slow" style={{ animationDelay: '0.5s' }}>
+        <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-2000 rounded-2xl flex items-center justify-center animate-pulse-slow" style={{ animationDelay: '0.5s' }}>
           <Server className="w-8 h-8 text-white" />
         </div>
         <div className="space-y-2">
@@ -137,7 +137,7 @@ const LaunchGraphic = () => (
     
     {/* Rocket launch */}
     <div className="relative animate-launch">
-      <div className="absolute -bottom-8 left-1/2 -ml-1 w-2 h-32 bg-gradient-to-t from-orange-500 via-amber-500 to-transparent opacity-70 blur-sm animate-flame" />
+      <div className="absolute -bottom-8 left-1/2 -ml-1 w-2 h-32 bg-gradient-to-t from-orange-500 via-blue-2000 to-transparent opacity-70 blur-sm animate-flame" />
       <div className="absolute -bottom-8 left-1/2 -ml-0.5 w-1 h-40 bg-gradient-to-t from-orange-400 via-yellow-400 to-transparent animate-flame" style={{ animationDelay: '0.1s' }} />
       
       <div className="relative w-32 h-32 bg-gradient-to-br from-orange-500 to-amber-500 rounded-3xl flex items-center justify-center shadow-2xl rotate-45">
@@ -238,7 +238,7 @@ export function ProcessSteps() {
 
                   <button 
                     onClick={scrollToTemplates}
-                    className="mt-8 px-6 py-3 bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white rounded-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300"
+                    className="mt-8 px-6 py-3 bg-gradient-to-r from-orange-600 to-blue-700 hover:from-orange-700 hover:to-amber-700 text-white rounded-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300"
                   >
                     See It In Action
                   </button>

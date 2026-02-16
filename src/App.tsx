@@ -162,9 +162,8 @@ export default function App() {
 
   return (
     <ThemeProvider defaultTheme="dark" storageKey="pro-technology-ui-theme">
-      <main className="min-h-screen bg-white dark:bg-slate-950">
+      <main className="min-h-screen bg-gradient-to-br from-white via-blue-50 to-blue-200 dark:from-blue-950 dark:via-blue-900 dark:to-blue-800">
         <Navbar onNavigate={handleNavigate} isLoggedIn={isLoggedIn} onLogout={handleLogout} />
-        
         <div className="pt-20">
           <HeroSection />
           <TrustBanner />
@@ -178,7 +177,6 @@ export default function App() {
           <CTABanner onNavigate={handleNavigate} />
           <Footer />
         </div>
-
         {/* Floating Chat Widget */}
         <FloatingChatWidget onOpenFullChat={() => handleNavigate('chatbot')} />
       </main>

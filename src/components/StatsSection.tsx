@@ -34,7 +34,7 @@ export function StatsSection() {
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-slate-900 dark:text-white mb-6">
             Trusted by{" "}
-            <span className="bg-gradient-to-r from-orange-600 to-amber-600 dark:from-orange-400 dark:to-amber-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-orange-600 to-blue-700 dark:from-orange-400 dark:to-amber-400 bg-clip-text text-transparent">
               1M+ users
             </span>
             {" "}in{" "}
@@ -51,9 +51,9 @@ export function StatsSection() {
           {stats.map((stat, index) => (
             <div 
               key={index} 
-              className="group bg-gradient-to-br from-orange-50 to-amber-50 dark:from-slate-800 dark:to-slate-900 p-8 rounded-3xl border-2 border-orange-100 dark:border-slate-700 text-center hover:shadow-2xl hover:shadow-orange-200/50 dark:hover:shadow-orange-900/20 transition-all duration-300 hover:-translate-y-2 hover:border-orange-300 dark:hover:border-orange-700"
+              className="group bg-gradient-to-br from-blue-100 to-blue-200 dark:from-slate-800 dark:to-slate-900 p-8 rounded-3xl border-2 border-orange-100 dark:border-slate-700 text-center hover:shadow-2xl hover:shadow-orange-200/50 dark:hover:shadow-orange-900/20 transition-all duration-300 hover:-translate-y-2 hover:border-orange-300 dark:hover:border-orange-700"
             >
-              <div className="w-16 h-16 bg-gradient-to-br from-orange-500 to-amber-500 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
+              <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
                 <stat.icon className="w-8 h-8 text-white" />
               </div>
               <div className="text-4xl md:text-5xl font-bold text-slate-900 dark:text-white mb-2">

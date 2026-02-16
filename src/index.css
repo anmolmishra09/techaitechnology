@@ -2,14 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Custom Text Selection Color - Orange/Amber Theme */
+/* Custom Text Selection Color - Blue Theme */
 ::selection {
-  background-color: #fcd34d !important; /* Tailwind amber-300 */
-  color: #78350f !important; /* Dark amber text for contrast */
+  background-color: #3b82f6 !important; /* Tailwind blue-500 */
+  color: #fff !important;
 }
 
 /* Firefox support */
 ::-moz-selection {
-  background-color: #fcd34d !important;
-  color: #78350f !important;
+  background-color: #3b82f6 !important;
+  color: #fff !important;
+}
+
+body {
+  @apply bg-blue-50 text-blue-900 dark:bg-blue-950 dark:text-blue-100;
 }

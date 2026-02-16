@@ -15,7 +15,7 @@ export function ContactPage({ onBack }: { onBack: () => void }) {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-50 dark:from-slate-950 dark:via-slate-900 dark:to-orange-950/30 px-4 py-12">
+    <div className="min-h-screen bg-gradient-to-br from-blue-100 via-blue-200 to-blue-200 dark:from-slate-950 dark:via-slate-900 dark:to-orange-950/30 px-4 py-12">
       <div className="max-w-4xl mx-auto">
         <Button 
           variant="ghost" 
@@ -112,7 +112,7 @@ export function ContactPage({ onBack }: { onBack: () => void }) {
 
               <Button 
                 type="submit" 
-                className="w-full bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white py-6 rounded-xl shadow-lg shadow-orange-500/30 hover:shadow-xl hover:shadow-orange-500/40 transition-all cursor-pointer"
+                className="w-full bg-gradient-to-r from-orange-600 to-blue-700 hover:from-orange-700 hover:to-amber-700 text-white py-6 rounded-xl shadow-lg shadow-orange-500/30 hover:shadow-xl hover:shadow-orange-500/40 transition-all cursor-pointer"
               >
                 <Send className="w-4 h-4 mr-2" />
                 Send Message

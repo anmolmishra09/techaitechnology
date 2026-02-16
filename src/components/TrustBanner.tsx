@@ -3,8 +3,8 @@ import { Star } from "lucide-react";
 // Mock company logos - in production, replace with real logo images
 const companies = [
   { name: "Microsoft", color: "from-blue-600 to-blue-700" },
-  { name: "Google", color: "from-red-500 to-yellow-500" },
-  { name: "Amazon", color: "from-orange-500 to-orange-600" },
+  { name: "Google", color: "from-red-500 to-blue-2000" },
+  { name: "Amazon", color: "from-blue-1000 to-orange-600" },
   { name: "Meta", color: "from-blue-500 to-blue-600" },
   { name: "Apple", color: "from-slate-700 to-slate-800" },
   { name: "Netflix", color: "from-red-600 to-red-700" },
@@ -38,7 +38,7 @@ export function TrustBanner() {
           </div>
           <h2 className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-2">
             Trusted by{" "}
-            <span className="bg-gradient-to-r from-orange-600 to-amber-600 dark:from-orange-400 dark:to-amber-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-orange-600 to-blue-700 dark:from-orange-400 dark:to-amber-400 bg-clip-text text-transparent">
               1M+ users
             </span>
             {" "}in{" "}

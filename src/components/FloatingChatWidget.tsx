@@ -90,7 +90,7 @@ export function FloatingChatWidget({ onOpenFullChat }: FloatingChatWidgetProps) 
       {isOpen && (
         <div className="fixed bottom-24 right-4 md:right-8 w-[90vw] md:w-96 h-[500px] bg-white dark:bg-slate-900 rounded-2xl shadow-2xl border-2 border-orange-200 dark:border-slate-700 flex flex-col z-50 animate-in slide-in-from-bottom-5 duration-300">
           {/* Header */}
-          <div className="bg-gradient-to-r from-orange-500 to-amber-500 p-4 rounded-t-2xl flex items-center justify-between">
+          <div className="bg-gradient-to-r from-blue-1000 to-blue-600 p-4 rounded-t-2xl flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center">
                 <MessageCircle className="w-6 h-6 text-orange-600" />
@@ -118,7 +118,7 @@ export function FloatingChatWidget({ onOpenFullChat }: FloatingChatWidgetProps) 
                 <div
                   className={`max-w-[80%] px-4 py-2 rounded-2xl ${
                     message.role === "user"
-                      ? "bg-gradient-to-r from-orange-500 to-amber-500 text-white"
+                      ? "bg-gradient-to-r from-blue-500 to-blue-2000 text-white"
                       : "bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white"
                   }`}
                 >
@@ -163,7 +163,7 @@ export function FloatingChatWidget({ onOpenFullChat }: FloatingChatWidgetProps) 
           {messages.length > 2 && (
             <button
               onClick={onOpenFullChat}
-              className="mx-4 mb-2 px-4 py-2 bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white text-sm font-medium rounded-lg transition-all duration-200 flex items-center justify-center gap-2"
+              className="mx-4 mb-2 px-4 py-2 bg-gradient-to-r from-orange-600 to-blue-700 hover:from-orange-700 hover:to-amber-700 text-white text-sm font-medium rounded-lg transition-all duration-200 flex items-center justify-center gap-2"
             >
               <MessageCircle className="w-4 h-4" />
               Open Full Chat for More Features

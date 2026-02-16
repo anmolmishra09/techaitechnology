@@ -110,7 +110,7 @@ export function FAQ({ onNavigate }: FAQProps) {
         </div>
 
         {/* Bottom CTA */}
-        <div className="mt-16 text-center bg-gradient-to-br from-orange-50 to-amber-50 dark:from-slate-800 dark:to-slate-900 rounded-3xl p-12 border-2 border-orange-200 dark:border-slate-700">
+        <div className="mt-16 text-center bg-gradient-to-br from-blue-100 to-blue-200 dark:from-slate-800 dark:to-slate-900 rounded-3xl p-12 border-2 border-orange-200 dark:border-slate-700">
           <h3 className="text-2xl md:text-3xl font-bold text-slate-900 dark:text-white mb-4">
             Still have questions?
           </h3>
@@ -120,7 +120,7 @@ export function FAQ({ onNavigate }: FAQProps) {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button 
               onClick={handleViewDocumentation}
-              className="px-6 py-3 bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white rounded-lg font-semibold shadow-lg hover:shadow-xl transition-all duration-300"
+              className="px-6 py-3 bg-gradient-to-r from-orange-600 to-blue-700 hover:from-orange-700 hover:to-amber-700 text-white rounded-lg font-semibold shadow-lg hover:shadow-xl transition-all duration-300"
             >
               View Documentation
             </button>

@@ -191,7 +191,7 @@ export function CareersPage({ onBack, onApply }: CareersPageProps) {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-50 dark:from-slate-950 dark:via-slate-900 dark:to-orange-950/30">
+    <div className="min-h-screen bg-gradient-to-br from-blue-100 via-blue-200 to-blue-200 dark:from-slate-950 dark:via-slate-900 dark:to-orange-950/30">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" onClick={onBack} className="mb-8 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white">
           <ArrowLeft className="mr-2 h-4 w-4" />
@@ -208,7 +208,7 @@ export function CareersPage({ onBack, onApply }: CareersPageProps) {
         </div>
 
         {/* Founders' Note Section */}
-        <div className="mb-24 bg-gradient-to-br from-orange-50 to-amber-50 dark:from-slate-900/50 dark:to-orange-950/30 rounded-3xl p-8 md:p-12 border border-orange-100 dark:border-orange-900/30">
+        <div className="mb-24 bg-gradient-to-br from-orange-50 to-blue-200 dark:from-slate-900/50 dark:to-orange-950/30 rounded-3xl p-8 md:p-12 border border-orange-100 dark:border-orange-900/30">
           <div className="max-w-4xl mx-auto">
             <div className="flex items-center gap-3 mb-8">
               <Heart className="w-8 h-8 text-orange-600 dark:text-orange-400" />
@@ -243,7 +243,7 @@ export function CareersPage({ onBack, onApply }: CareersPageProps) {
                 </p>
                 <div className="flex items-center gap-6">
                   <div className="flex -space-x-4">
-                    <div className="w-12 h-12 rounded-full bg-gradient-to-br from-orange-400 to-amber-500 flex items-center justify-center text-white font-bold border-2 border-white dark:border-slate-800">
+                    <div className="w-12 h-12 rounded-full bg-gradient-to-br from-orange-400 to-blue-600 flex items-center justify-center text-white font-bold border-2 border-white dark:border-slate-800">
                       AK
                     </div>
                     <div className="w-12 h-12 rounded-full bg-gradient-to-br from-teal-400 to-cyan-500 flex items-center justify-center text-white font-bold border-2 border-white dark:border-slate-800">
@@ -281,13 +281,13 @@ export function CareersPage({ onBack, onApply }: CareersPageProps) {
                 icon: Lightbulb,
                 title: "Product Thinkers",
                 description: "You don't just write code—you understand why you're building something and how it impacts users.",
-                color: "from-yellow-500 to-orange-500"
+                color: "from-blue-2000 to-orange-500"
               },
               {
                 icon: Zap,
                 title: "Fast Movers",
                 description: "You thrive in a fast-paced environment where shipping quickly and iterating is the norm.",
-                color: "from-orange-500 to-red-500"
+                color: "from-blue-500 to-red-500"
               },
               {
                 icon: TrendingUp,
@@ -311,7 +311,7 @@ export function CareersPage({ onBack, onApply }: CareersPageProps) {
                 icon: Trophy,
                 title: "Excellence Driven",
                 description: "Good isn't good enough. You take pride in your craft and always aim for exceptional quality.",
-                color: "from-amber-500 to-yellow-500"
+                color: "from-blue-2000 to-blue-2000"
               }
             ].map((trait, index) => (
               <div 
@@ -453,7 +453,7 @@ export function CareersPage({ onBack, onApply }: CareersPageProps) {
 
               <Button 
                 onClick={() => onApply(job.title)}
-                className="w-full bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white shadow-lg shadow-orange-500/20 hover:shadow-xl hover:shadow-orange-500/30 transition-all"
+                className="w-full bg-gradient-to-r from-orange-600 to-blue-700 hover:from-orange-700 hover:to-amber-700 text-white shadow-lg shadow-orange-500/20 hover:shadow-xl hover:shadow-orange-500/30 transition-all"
               >
                 Apply Now
               </Button>

@@ -152,7 +152,7 @@ export function ChatbotPage({ onBack }: ChatbotPageProps) {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-50 dark:from-slate-950 dark:via-indigo-950 dark:to-slate-950">
+    <div className="min-h-screen bg-gradient-to-br from-blue-100 via-blue-200 to-blue-200 dark:from-slate-950 dark:via-indigo-950 dark:to-slate-950">
       {/* Header */}
       <div className="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 sticky top-0 z-10">
         <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
@@ -166,7 +166,7 @@ export function ChatbotPage({ onBack }: ChatbotPageProps) {
               Back
             </Button>
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-gradient-to-br from-orange-500 to-amber-500 rounded-full flex items-center justify-center">
+              <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center">
                 <Bot className="w-6 h-6 text-white" />
               </div>
               <div>
@@ -213,7 +213,7 @@ export function ChatbotPage({ onBack }: ChatbotPageProps) {
                 <div className={`w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0 ${
                   message.role === "user"
                     ? "bg-gradient-to-br from-slate-500 to-slate-700"
-                    : "bg-gradient-to-br from-orange-500 to-amber-500"
+                    : "bg-gradient-to-br from-orange-500 to-blue-2000"
                 }`}>
                   {message.role === "user" ? (
                     <User className="w-5 h-5 text-white" />
@@ -295,7 +295,7 @@ export function ChatbotPage({ onBack }: ChatbotPageProps) {
               <Button
                 onClick={handleSend}
                 disabled={!input.trim() || isTyping}
-                className="px-6 py-4 bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+                className="px-6 py-4 bg-gradient-to-r from-orange-600 to-blue-700 hover:from-orange-700 hover:to-amber-700 text-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 <Send className="w-5 h-5" />
               </Button>

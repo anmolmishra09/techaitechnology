@@ -186,7 +186,7 @@ export function SignupPage({ onBack, onSignupSuccess }: SignupPageProps) {
 
               <Button 
                 type="submit" 
-                className="w-full bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white shadow-lg shadow-orange-500/30 hover:shadow-xl hover:shadow-orange-500/40 transition-all cursor-pointer"
+                className="w-full bg-gradient-to-r from-orange-600 to-blue-700 hover:from-orange-700 hover:to-amber-700 text-white shadow-lg shadow-orange-500/30 hover:shadow-xl hover:shadow-orange-500/40 transition-all cursor-pointer"
                 disabled={isLoading}
               >
                 {isLoading ? (
