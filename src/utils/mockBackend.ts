@@ -1,6 +1,8 @@
 // Simulated API delay to mimic network requests
 const delay = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
 
+import logo from "../assets/logo.png";
+
 // --- Types ---
 export interface User {
   id: string;
@@ -87,7 +89,7 @@ export const mockArticles: Article[] = Array.from({ length: 50 }, (_, i) => {
   ];
   // Use the only available image as fallback
   const images = [
-    require("../assets/logo.png"),
+    logo,
   ];
   const featured = id % 7 === 0 || id === 1 || id === 2;
   // Generate unique content for each article

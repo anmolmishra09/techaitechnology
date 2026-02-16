@@ -54,7 +54,7 @@ export function HeroSection() {
       <div className="absolute inset-0 bg-gradient-to-br from-orange-50/80 via-amber-50/80 to-yellow-50/80 dark:from-slate-950/80 dark:via-indigo-950/80 dark:to-slate-950/80" />
       
       {/* Interactive LLM Animation */}
-      <LLMInteractiveAnimation />
+      {/* <LLMInteractiveAnimation /> */}
       
       {/* Organic Floating Shapes - Orange and Amber theme */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none z-0">

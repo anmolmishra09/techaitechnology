@@ -18,7 +18,7 @@ export function ArticlesPage({ onBack }: { onBack: () => void }) {
     : articles.filter(article => article.category === selectedCategory);
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-white to-orange-50 dark:from-slate-950 dark:to-indigo-950 px-4 py-12">
+    <div className="min-h-screen bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-50 dark:from-slate-950 dark:via-slate-900 dark:to-orange-950/30 px-4 py-12">
       <div className="max-w-7xl mx-auto">
         <Button 
           variant="ghost" 
